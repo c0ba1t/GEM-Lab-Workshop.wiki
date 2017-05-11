@@ -16,40 +16,40 @@
           positioned much closer to its true value. 
 
 
-GCP_1-10.png
+[[img/GCP_1-10.png]]
 
-GCP_1-2-3-4.png
+[[img/GCP_1-2-3-4.png]]
 
-GCP_1.png
+[[img/GCP_1.png]]
 
-GCP_2.png
+[[img/GCP_2.png]]
 
-GCP_3.png
+[[img/GCP_3.png]]
 
-GCP_4.png
+[[img/GCP_4.png]]
 
-GCP_6_withstar.png
+[[img/GCP_6_withstar.png]]
 
-GCP_6.png
+[[img/GCP_6.png]]
 
-GCP_7.png
+[[img/GCP_7.png]]
 
-GCP_8-9-10.png
+[[img/GCP_8-9-10.png]]
 
-GCP-8_withstar.png
+[[img/GCP-8_withstar.png]]
 
-GCP_9_withstar.png
+[[img/GCP_9_withstar.png]]
 
-GCP_9.png
+[[img/GCP_9.png]]
 
-GCP_10_withstar.png
+[[img/GCP_10_withstar.png]]
 
-GCP_10.png
+[[img/GCP_10.png]]
 
-GCP_10-11.png
+[[img/GCP_10-11.png]]
 
-GCP_11_withstar.png  
+[[img/GCP_11_withstar.png]]
 
-GCP_11.png
+[[img/GCP_11.png]]
 
 
