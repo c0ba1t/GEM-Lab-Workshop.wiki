@@ -6,7 +6,7 @@
 
     * select filter photos by marker
 
-    * double click first marker
+    * double click first photo
 
     * drag marker to correct position
 
